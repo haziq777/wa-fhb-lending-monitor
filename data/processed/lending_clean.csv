@@ -1,0 +1,253 @@
+segment,quarter_end,geography,loan_count,loan_value_aud
+owner_occupier,2002-09-30,Australia,25782,4377500000
+owner_occupier,2002-09-30,Western Australia,3242,435100000
+owner_occupier,2002-12-31,Australia,23601,4119100000
+owner_occupier,2002-12-31,Western Australia,3030,409100000
+owner_occupier,2003-03-31,Australia,21676,3872100000
+owner_occupier,2003-03-31,Western Australia,2831,404400000
+owner_occupier,2003-06-30,Australia,22213,4226400000
+owner_occupier,2003-06-30,Western Australia,2948,439900000
+owner_occupier,2003-09-30,Australia,22748,4669100000
+owner_occupier,2003-09-30,Western Australia,3165,484600000
+owner_occupier,2003-12-31,Australia,21765,4458000000
+owner_occupier,2003-12-31,Western Australia,3204,492500000
+owner_occupier,2004-03-31,Australia,17253,3583600000
+owner_occupier,2004-03-31,Western Australia,2627,420800000
+owner_occupier,2004-06-30,Australia,19288,4304800000
+owner_occupier,2004-06-30,Western Australia,2651,436400000
+owner_occupier,2004-09-30,Australia,22378,5112800000
+owner_occupier,2004-09-30,Western Australia,3833,669600000
+owner_occupier,2004-12-31,Australia,23472,5378900000
+owner_occupier,2004-12-31,Western Australia,3911,700400000
+owner_occupier,2005-03-31,Australia,22697,5189000000
+owner_occupier,2005-03-31,Western Australia,3602,647100000
+owner_occupier,2005-06-30,Australia,26204,6061200000
+owner_occupier,2005-06-30,Western Australia,3918,728000000
+owner_occupier,2005-09-30,Australia,27442,6522100000
+owner_occupier,2005-09-30,Western Australia,4187,796000000
+owner_occupier,2005-12-31,Australia,30110,7170700000
+owner_occupier,2005-12-31,Western Australia,4257,845700000
+owner_occupier,2006-03-31,Australia,28335,6826500000
+owner_occupier,2006-03-31,Western Australia,4192,869200000
+owner_occupier,2006-06-30,Australia,30691,7514200000
+owner_occupier,2006-06-30,Western Australia,3914,850400000
+owner_occupier,2006-09-30,Australia,29372,7268900000
+owner_occupier,2006-09-30,Western Australia,3555,812000000
+owner_occupier,2006-12-31,Australia,30282,7528900000
+owner_occupier,2006-12-31,Western Australia,3013,684800000
+owner_occupier,2007-03-31,Australia,27579,6922900000
+owner_occupier,2007-03-31,Western Australia,2710,608600000
+owner_occupier,2007-06-30,Australia,30959,8082200000
+owner_occupier,2007-06-30,Western Australia,3430,822000000
+owner_occupier,2007-09-30,Australia,30666,8172800000
+owner_occupier,2007-09-30,Western Australia,4078,1069400000
+owner_occupier,2007-12-31,Australia,33382,8570800000
+owner_occupier,2007-12-31,Western Australia,3975,992000000
+owner_occupier,2008-03-31,Australia,27354,6893900000
+owner_occupier,2008-03-31,Western Australia,3567,881500000
+owner_occupier,2008-06-30,Australia,25593,6757400000
+owner_occupier,2008-06-30,Western Australia,3497,902200000
+owner_occupier,2008-09-30,Australia,25459,7048400000
+owner_occupier,2008-09-30,Western Australia,3664,979600000
+owner_occupier,2008-12-31,Australia,32511,9649200000
+owner_occupier,2008-12-31,Western Australia,4112,1206500000
+owner_occupier,2009-03-31,Australia,41780,12754900000
+owner_occupier,2009-03-31,Western Australia,5135,1598200000
+owner_occupier,2009-06-30,Australia,50097,15324400000
+owner_occupier,2009-06-30,Western Australia,6384,2016000000
+owner_occupier,2009-09-30,Australia,43625,13186500000
+owner_occupier,2009-09-30,Western Australia,6203,1952200000
+owner_occupier,2009-12-31,Australia,37369,11711400000
+owner_occupier,2009-12-31,Western Australia,5789,1844700000
+owner_occupier,2010-03-31,Australia,22942,7194800000
+owner_occupier,2010-03-31,Western Australia,3318,1039400000
+owner_occupier,2010-06-30,Australia,21192,6749700000
+owner_occupier,2010-06-30,Western Australia,2596,783800000
+owner_occupier,2010-09-30,Australia,20298,6439900000
+owner_occupier,2010-09-30,Western Australia,2428,729200000
+owner_occupier,2010-12-31,Australia,21458,6795300000
+owner_occupier,2010-12-31,Western Australia,2965,872100000
+owner_occupier,2011-03-31,Australia,17875,5560200000
+owner_occupier,2011-03-31,Western Australia,2667,772300000
+owner_occupier,2011-06-30,Australia,20408,6482400000
+owner_occupier,2011-06-30,Western Australia,3114,928900000
+owner_occupier,2011-09-30,Australia,21022,6648300000
+owner_occupier,2011-09-30,Western Australia,3219,971700000
+owner_occupier,2011-12-31,Australia,26436,8272700000
+owner_occupier,2011-12-31,Western Australia,3538,1054600000
+owner_occupier,2012-03-31,Australia,21467,6634800000
+owner_occupier,2012-03-31,Western Australia,3645,1120000000
+owner_occupier,2012-06-30,Australia,22662,7163600000
+owner_occupier,2012-06-30,Western Australia,3979,1254100000
+owner_occupier,2012-09-30,Australia,24017,7640800000
+owner_occupier,2012-09-30,Western Australia,4330,1364700000
+owner_occupier,2012-12-31,Australia,23680,7644700000
+owner_occupier,2012-12-31,Western Australia,4716,1509900000
+owner_occupier,2013-03-31,Australia,19809,6416100000
+owner_occupier,2013-03-31,Western Australia,4321,1456200000
+owner_occupier,2013-06-30,Australia,23775,7639300000
+owner_occupier,2013-06-30,Western Australia,5324,1775700000
+owner_occupier,2013-09-30,Australia,24032,7684500000
+owner_occupier,2013-09-30,Western Australia,4969,1664200000
+owner_occupier,2013-12-31,Australia,24255,8064100000
+owner_occupier,2013-12-31,Western Australia,4852,1656100000
+owner_occupier,2014-03-31,Australia,20931,7018600000
+owner_occupier,2014-03-31,Western Australia,4597,1608000000
+owner_occupier,2014-06-30,Australia,22517,7708000000
+owner_occupier,2014-06-30,Western Australia,5174,1872100000
+owner_occupier,2014-09-30,Australia,22547,7582100000
+owner_occupier,2014-09-30,Western Australia,4750,1671300000
+owner_occupier,2014-12-31,Australia,23376,7897200000
+owner_occupier,2014-12-31,Western Australia,4726,1663100000
+owner_occupier,2015-03-31,Australia,19894,6750900000
+owner_occupier,2015-03-31,Western Australia,3998,1443400000
+owner_occupier,2015-06-30,Australia,21202,7440800000
+owner_occupier,2015-06-30,Western Australia,4413,1613600000
+owner_occupier,2015-09-30,Australia,21014,7426000000
+owner_occupier,2015-09-30,Western Australia,4143,1483500000
+owner_occupier,2015-12-31,Australia,21331,7690100000
+owner_occupier,2015-12-31,Western Australia,4017,1445400000
+owner_occupier,2016-03-31,Australia,18792,6489900000
+owner_occupier,2016-03-31,Western Australia,3387,1167000000
+owner_occupier,2016-06-30,Australia,21479,7443100000
+owner_occupier,2016-06-30,Western Australia,3717,1251900000
+owner_occupier,2016-09-30,Australia,20093,7057300000
+owner_occupier,2016-09-30,Western Australia,3512,1197000000
+owner_occupier,2016-12-31,Australia,21453,7623300000
+owner_occupier,2016-12-31,Western Australia,3559,1217400000
+owner_occupier,2017-03-31,Australia,19040,6559700000
+owner_occupier,2017-03-31,Western Australia,3321,1089800000
+owner_occupier,2017-06-30,Australia,21694,7566500000
+owner_occupier,2017-06-30,Western Australia,3856,1268900000
+owner_occupier,2017-09-30,Australia,26633,9365500000
+owner_occupier,2017-09-30,Western Australia,4166,1346800000
+owner_occupier,2017-12-31,Australia,28492,10273700000
+owner_occupier,2017-12-31,Western Australia,3759,1263100000
+owner_occupier,2018-03-31,Australia,24377,8843100000
+owner_occupier,2018-03-31,Western Australia,3366,1101900000
+owner_occupier,2018-06-30,Australia,26175,9938200000
+owner_occupier,2018-06-30,Western Australia,3536,1196500000
+owner_occupier,2018-09-30,Australia,25856,9674800000
+owner_occupier,2018-09-30,Western Australia,3382,1093200000
+owner_occupier,2018-12-31,Australia,26848,9949700000
+owner_occupier,2018-12-31,Western Australia,3610,1178300000
+owner_occupier,2019-03-31,Australia,21569,8014200000
+owner_occupier,2019-03-31,Western Australia,3115,1022300000
+owner_occupier,2019-06-30,Australia,24309,9328400000
+owner_occupier,2019-06-30,Western Australia,3270,1073800000
+owner_occupier,2019-09-30,Australia,26978,10867900000
+owner_occupier,2019-09-30,Western Australia,3539,1207300000
+owner_occupier,2019-12-31,Australia,30452,12620700000
+owner_occupier,2019-12-31,Western Australia,3641,1260500000
+owner_occupier,2020-03-31,Australia,27081,11394000000
+owner_occupier,2020-03-31,Western Australia,3552,1253100000
+owner_occupier,2020-06-30,Australia,27120,11599600000
+owner_occupier,2020-06-30,Western Australia,3202,1134500000
+owner_occupier,2020-09-30,Australia,37435,15068300000
+owner_occupier,2020-09-30,Western Australia,5152,1747200000
+owner_occupier,2020-12-31,Australia,46084,19194900000
+owner_occupier,2020-12-31,Western Australia,7210,2587100000
+owner_occupier,2021-03-31,Australia,44057,18750000000
+owner_occupier,2021-03-31,Western Australia,7277,2689800000
+owner_occupier,2021-06-30,Australia,43282,19482400000
+owner_occupier,2021-06-30,Western Australia,6227,2291100000
+owner_occupier,2021-09-30,Australia,37853,17364100000
+owner_occupier,2021-09-30,Western Australia,5574,2037300000
+owner_occupier,2021-12-31,Australia,37616,17715000000
+owner_occupier,2021-12-31,Western Australia,5345,1971100000
+owner_occupier,2022-03-31,Australia,30687,14664600000
+owner_occupier,2022-03-31,Western Australia,5001,1912300000
+owner_occupier,2022-06-30,Australia,31396,15132000000
+owner_occupier,2022-06-30,Western Australia,4558,1775100000
+owner_occupier,2022-09-30,Australia,28362,13709000000
+owner_occupier,2022-09-30,Western Australia,4228,1693700000
+owner_occupier,2022-12-31,Australia,28304,13798000000
+owner_occupier,2022-12-31,Western Australia,4079,1605300000
+owner_occupier,2023-03-31,Australia,23897,11582300000
+owner_occupier,2023-03-31,Western Australia,3655,1474900000
+owner_occupier,2023-06-30,Australia,28653,14270000000
+owner_occupier,2023-06-30,Western Australia,4034,1638000000
+owner_occupier,2023-09-30,Australia,27005,13576800000
+owner_occupier,2023-09-30,Western Australia,3654,1533200000
+owner_occupier,2023-12-31,Australia,31539,16223200000
+owner_occupier,2023-12-31,Western Australia,4283,1870600000
+owner_occupier,2024-03-31,Australia,25912,13429900000
+owner_occupier,2024-03-31,Western Australia,3791,1723400000
+owner_occupier,2024-06-30,Australia,30736,16357000000
+owner_occupier,2024-06-30,Western Australia,4137,1966600000
+owner_occupier,2024-09-30,Australia,29515,15835100000
+owner_occupier,2024-09-30,Western Australia,3722,1796000000
+owner_occupier,2024-12-31,Australia,30955,16819600000
+owner_occupier,2024-12-31,Western Australia,3856,1918500000
+owner_occupier,2025-03-31,Australia,26032,14128100000
+owner_occupier,2025-03-31,Western Australia,3435,1742700000
+owner_occupier,2025-06-30,Australia,30167,16734600000
+owner_occupier,2025-06-30,Western Australia,3658,1921700000
+owner_occupier,2025-09-30,Australia,29252,16388400000
+owner_occupier,2025-09-30,Western Australia,3436,1824100000
+owner_occupier,2025-12-31,Australia,34013,20667100000
+owner_occupier,2025-12-31,Western Australia,3967,2315600000
+owner_occupier,2026-03-31,Australia,27134,16658400000
+owner_occupier,2026-03-31,Western Australia,3518,2136400000
+owner_occupier,2026-06-30,Australia,30140,18386500000
+owner_occupier,2026-06-30,Western Australia,3592,2194500000
+owner_occupier,2026-09-30,Australia,25714,15860500000
+owner_occupier,2026-09-30,Western Australia,3204,1991300000
+investor,2019-09-30,Australia,1702,775800000
+investor,2019-09-30,Western Australia,96,34900000
+investor,2019-12-31,Australia,1662,795700000
+investor,2019-12-31,Western Australia,123,38800000
+investor,2020-03-31,Australia,1188,538600000
+investor,2020-03-31,Western Australia,105,35600000
+investor,2020-06-30,Australia,1293,628700000
+investor,2020-06-30,Western Australia,59,21700000
+investor,2020-09-30,Australia,1702,795300000
+investor,2020-09-30,Western Australia,162,48700000
+investor,2020-12-31,Australia,1977,942900000
+investor,2020-12-31,Western Australia,195,61500000
+investor,2021-03-31,Australia,2183,1057600000
+investor,2021-03-31,Western Australia,236,77200000
+investor,2021-06-30,Australia,2802,1504600000
+investor,2021-06-30,Western Australia,238,88600000
+investor,2021-09-30,Australia,2707,1517700000
+investor,2021-09-30,Western Australia,203,74100000
+investor,2021-12-31,Australia,3023,1716500000
+investor,2021-12-31,Western Australia,261,99200000
+investor,2022-03-31,Australia,2539,1436000000
+investor,2022-03-31,Western Australia,259,99400000
+investor,2022-06-30,Australia,2292,1326500000
+investor,2022-06-30,Western Australia,254,105800000
+investor,2022-09-30,Australia,1783,965400000
+investor,2022-09-30,Western Australia,183,75000000
+investor,2022-12-31,Australia,1688,943700000
+investor,2022-12-31,Western Australia,178,68800000
+investor,2023-03-31,Australia,1480,848000000
+investor,2023-03-31,Western Australia,166,68800000
+investor,2023-06-30,Australia,1879,1041700000
+investor,2023-06-30,Western Australia,205,79500000
+investor,2023-09-30,Australia,2030,1094500000
+investor,2023-09-30,Western Australia,250,102700000
+investor,2023-12-31,Australia,2061,1148000000
+investor,2023-12-31,Western Australia,198,84400000
+investor,2024-03-31,Australia,1766,998400000
+investor,2024-03-31,Western Australia,220,99200000
+investor,2024-06-30,Australia,2438,1336000000
+investor,2024-06-30,Western Australia,279,129500000
+investor,2024-09-30,Australia,2320,1306800000
+investor,2024-09-30,Western Australia,274,138500000
+investor,2024-12-31,Australia,1817,1038800000
+investor,2024-12-31,Western Australia,209,102100000
+investor,2025-03-31,Australia,1318,778000000
+investor,2025-03-31,Western Australia,169,83100000
+investor,2025-06-30,Australia,1663,978700000
+investor,2025-06-30,Western Australia,220,112600000
+investor,2025-09-30,Australia,1885,1132600000
+investor,2025-09-30,Western Australia,181,100300000
+investor,2025-12-31,Australia,1945,1216000000
+investor,2025-12-31,Western Australia,210,115600000
+investor,2026-03-31,Australia,1525,974800000
+investor,2026-03-31,Western Australia,184,108500000
+investor,2026-06-30,Australia,1574,974900000
+investor,2026-06-30,Western Australia,180,110200000
+investor,2026-09-30,Australia,904,567700000
+investor,2026-09-30,Western Australia,106,59700000

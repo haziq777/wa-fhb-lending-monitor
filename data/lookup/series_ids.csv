@@ -1,0 +1,9 @@
+segment,geography,measure,unit,series_type,series_id,source_file
+owner_occupier,Australia,Number,Number,Original,A130267830J,560124.xlsx
+owner_occupier,Western Australia,Number,Number,Original,A130268294J,560124.xlsx
+owner_occupier,Australia,Value,$ Millions,Original,A130267829X,560124.xlsx
+owner_occupier,Western Australia,Value,$ Millions,Original,A130268293F,560124.xlsx
+investor,Australia,Number,Number,Original,A130268864X,560125.xlsx
+investor,Western Australia,Number,Number,Original,A130268225C,560125.xlsx
+investor,Australia,Value,$ Millions,Original,A130268863W,560125.xlsx
+investor,Western Australia,Value,$ Millions,Original,A130268224A,560125.xlsx
